@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timeTable SYSTEM "timeTable.dtd">
+<timeTable>
+    <complexes>
+        <complex code="C1">
+            <name>Фитнес-центр Олимп</name>
+            <address>г. Москва, ул. Спортивная, 12</address>
+        </complex>
+
+        <complex code="C2">
+            <name>Спорткомплекс Арена</name>
+            <address>г. Москва, Ленинградский проспект, 45</address>
+        </complex>
+    </complexes>
+
+    <lessons>
+        <lesson no="1" complex="C1">
+            <date>2025-01-10</date>
+            <time>10:00</time>
+        </lesson>
+
+        <lesson no="2" complex="C2">
+            <date>2025-01-11</date>
+            <time>12:30</time>
+        </lesson>
+    </lessons>
+</timeTable>
